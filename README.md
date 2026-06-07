@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Sello Chokoe 👋
 
-<!--
-**sellochokoe98-cyber/sellochokoe98-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst with healthcare data management experience and skills in SQL, Power BI, Excel, and Python.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📊 Data Analytics Enthusiast
+- 🏥 Healthcare Data Capturer
+- 📈 Interested in Healthcare, HR, Sales, and Marketing Analytics
+- 💡 Passionate about transforming data into actionable insights
+
+Technical Skills
+
+- SQL
+- Power BI
+- Excel
+- Python
+- Data Visualization
+- Data Cleaning
+- Dashboard Development
+
+Portfolio Projects
+
+🔗 Data Analytics Portfolio: "Data-Analytics" (https://github.com/sellochokoe98-cyber/Data-Analytics)
+
+Connect With Me
+
+📧 sellochokoe98@gmail.com
+
+🌐 https://sites.google.com/view/sellochokoe/home
